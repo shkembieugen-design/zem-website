@@ -1,0 +1,2 @@
+const d=document.getElementById('d');d.min=new Date().toISOString().slice(0,10);
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const o=document.getElementById('ok'),n=document.getElementById('n').value.trim(),p=document.getElementById('p').value;o.textContent=(!n||!d.value||p.replace(/\D/g,'').length<7)?'Shto emrin, datën dhe telefonin.':`Faleminderit, ${n}! Kërkesa për ${document.getElementById('s').value} më ${d.value} u regjistrua. (Demo, nuk dërgohet.)`}
