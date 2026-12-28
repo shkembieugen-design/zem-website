@@ -1,0 +1,36 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ready-sites",
+      "destination": "/ready-made-websites",
+      "permanent": true
+    },
+    {
+      "source": "/ready-made",
+      "destination": "/ready-made-websites",
+      "permanent": true
+    },
+    {
+      "source": "/ready",
+      "destination": "/ready-made-websites",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
